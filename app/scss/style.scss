@@ -1,0 +1,195 @@
+@forward 'globals';
+@forward 'util';
+@forward 'components';
+
+/* =========================
+   <= 1024px (Tablet & Small Desktop)
+========================= */
+@media (max-width: 1024px) {
+
+  .grid,
+  .stats,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split {
+    min-height: auto;
+  }
+
+  .name {
+    left: 16px;
+  }
+
+  .split-content {
+    padding: 60px 30px;
+  }
+
+  .card {
+    min-height: 500px;
+  }
+
+  .hero-content {
+    padding-inline: 20px;
+    bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 4vw, 5rem);
+    line-height: 0.95;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+
+  .hero img {
+    height: 100%;
+    object-position: 20% top;
+  }
+
+  .showcase-content {
+    position: static;
+    transform: none;
+    padding: clamp(40px, 6vw, 60px) clamp(24px, 4vw, 48px);
+    background: none;
+    color: var(--text);
+    max-width: 100%;
+  }
+
+  .showcase::after {
+    display: none;
+  }
+
+  .showcase {
+    height: auto;
+  }
+  
+}
+
+
+/* =========================
+   <= 768px (Mobile)
+========================= */
+@media (max-width: 768px) {
+
+  .nav-links {
+    width: 100vw;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+   .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase {
+    height: auto;
+  }
+
+  .showcase::after {
+    display: none;
+  }
+
+  .showcase img {
+    object-position: center center;
+    height: 280px;
+  }
+
+  .showcase-content {
+    padding: 40px 20px;
+  }
+
+  .hero {
+    height: 110vh;
+  }
+
+  .hero-content {
+    padding-inline: 20px;
+    bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    max-width: 14ch;
+    margin-bottom: 12px;
+  }
+
+  .hero p {
+    font-size: clamp(0.65rem, 1vw, 1.05rem);
+    margin-bottom: 15px;
+  }
+
+  .split-content {
+    padding-inline: 20px;
+  }
+
+  .showcase-content p {
+    margin-right: 0;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn {
+    width: fit-content;
+  }
+
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .split-image {
+    order: 1;
+  }
+
+  .split-content {
+    order: 2;
+  }
+}
+
+
+/* =========================
+   HERO IMAGE POSITIONING (Responsive Cropping)
+========================= */
+.hero img {
+  object-position: 80%;
+}
+
+/* große Screens */
+@media (min-width: 1200px) {
+
+}
+
+/* sehr große Screens */
+@media (min-width: 1600px) {
+  .hero img {
+    object-position: 50% 33%;
+  }
+  .hero h1 {
+    font-size: clamp(3.5rem, 4vw, 5rem);
+    line-height: 0.95;
+  }
+}
+
+/* sehr kleine Geräte */
+@media (max-width: 375px) {
+  .hero img {
+    object-position: 50% 80%;
+  }
+
+  .hero-content {
+    bottom: 20px;
+  }
+}
